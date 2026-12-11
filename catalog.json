@@ -1,0 +1,65 @@
+{
+ "generatedAt": "2026-12-11",
+ "works": [
+  {
+   "id": "3d-games",
+   "title": "3Dゲーム集",
+   "category": "ミニゲーム集",
+   "status": "公開中",
+   "date": "2026-12-06",
+   "description": "シンプルだけど、ついもう一回。片手で遊べる小さな3Dゲームが5つ入ったゲーム集です。",
+   "howto": "片手で遊べる3Dゲームが5つ入っています。記録はブラウザの中に保存され、ファイルに書き出してバックアップもできます。ホーム画面に追加するとオフラインでも遊べます。",
+   "url": "https://tanabata-soft.github.io/m3nh6dd91v/",
+   "thumb": "thumbs/3d-games.png",
+   "color": "#1b2340"
+  },
+  {
+   "id": "dino",
+   "title": "ダイノラン",
+   "category": "ランゲーム",
+   "status": "公開中",
+   "date": "2026-12-01",
+   "description": "自動で走る恐竜をタップでジャンプさせ、サボテンや岩をよけてゴールを目指す横スクロールランゲーム。",
+   "howto": "タップでジャンプし、押し続ける長さでジャンプの高さが変わります。サボテンや岩をよけてゴールを目指してください。全10ステージあります。",
+   "url": "https://mmishina-art.github.io/simple_dino/",
+   "thumb": "thumbs/dino.png",
+   "color": "#F7F1DE"
+  },
+  {
+   "id": "shogi",
+   "title": "戦国将棋 ―信長・秀吉・家康―",
+   "category": "将棋・歴史",
+   "status": "公開中",
+   "date": "2026-11-30",
+   "description": "戦国の合戦を将棋で追体験しながら日本史が学べるアプリ。三英雄の物語・全24話に、対局後の「歴史メモ」付き。",
+   "howto": "信長・秀吉・家康の三英雄の物語、全24話を将棋の対局で進めます。対局後には「歴史メモ」が読めます。将棋のルールのチュートリアルもあります。",
+   "url": "https://mmishina-art.github.io/simple_shogi/",
+   "thumb": "thumbs/shogi.png",
+   "color": "#16110D"
+  },
+  {
+   "id": "novel",
+   "title": "選択肢で分岐する、朗読付きノベル",
+   "category": "分岐ノベル",
+   "status": "公開中",
+   "date": "2026-11-30",
+   "description": "読み進める要所で選択肢が現れ、物語が枝分かれしていくノベルゲーム集。舞台の異なる短編が8作入っています。",
+   "howto": "物語の要所で現れる選択肢を選ぶと、話が枝分かれしていきます。学校、図書室、カフェなど舞台の異なる短編が8作入っていて、朗読付きです。1話10〜20分ほどで読めます。",
+   "url": "https://mmishina-art.github.io/simple_visual_novel/",
+   "thumb": "thumbs/novel.png",
+   "color": "#3D2B1A"
+  },
+  {
+   "id": "chess",
+   "title": "チェスクエスト",
+   "category": "チェスRPG",
+   "status": "公開中",
+   "date": "2026-11-09",
+   "description": "ファンタジーRPG風のチェスゲーム。駒の動かし方から学べるチュートリアルと、10人の守り手に挑むストーリーモード「影の塔」が入っています。",
+   "howto": "駒の動かし方から学べるチュートリアルがあります。ストーリーモード「影の塔」では10人の守り手に挑みます。フリー対戦もできます。",
+   "url": "https://mmishina-art.github.io/simple_chess/",
+   "thumb": "thumbs/chess.png",
+   "color": "#151133"
+  }
+ ]
+}

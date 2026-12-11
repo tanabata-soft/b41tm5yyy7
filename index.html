@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1b2340">
+<title>ゲーム作品一覧</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <div>
+      <h1>ゲーム作品一覧</h1>
+      <p class="ver" id="ver"></p>
+    </div>
+    <button id="updateBtn" type="button">更新</button>
+  </div>
+  <p class="sub" id="count"></p>
+  <input id="q" type="search" placeholder="題名・説明で検索" aria-label="検索">
+  <div class="controls">
+    <select id="cat" aria-label="カテゴリ"></select>
+    <select id="sort" aria-label="並び替え">
+      <option value="date-desc">新しい順</option>
+      <option value="date-asc">古い順</option>
+      <option value="title">題名順</option>
+    </select>
+  </div>
+  <p class="msg" id="msg" role="status"></p>
+</header>
+<main id="list"></main>
+<footer><p id="footver"></p></footer>
+<dialog id="detail">
+  <button id="closeBtn" type="button" aria-label="閉じる">×</button>
+  <div id="detailBody"></div>
+</dialog>
+<script src="version.js"></script>
+<script src="qrcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
